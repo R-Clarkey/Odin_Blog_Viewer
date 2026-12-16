@@ -14,8 +14,7 @@ export default function BecomeAuthorButton() {
 		setMessage("")
 
 		try {
-            const response = await postBecomeAuthor(password)
-            console.log(response)
+            await postBecomeAuthor(password)
 			setMessage("You are now an author!")
 			setPassword("")
 		} catch (err) {
