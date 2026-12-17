@@ -1,6 +1,6 @@
-# Blog API
+# Blog Viewer
 
-A RESTful Blog API built as part of The Odin Project’s Node.js curriculum. The project focuses on creating a functioning API with basic CRUD operations for blog posts, comments, and user/admin content management.
+A React frontend for a RESTful Blog API built as part of The Odin Project’s Node.js curriculum. The project focuses on creating a functioning API with basic CRUD operations for blog posts, comments, and user/admin content management. The React frontend allows users to view different posts, filter by author and comment.
 
 ![Screenshot](assets/blog-landing.png)
 
